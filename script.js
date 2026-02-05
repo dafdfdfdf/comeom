@@ -168,3 +168,4 @@ backToDetailButton.addEventListener('click', () => {
     showDetailView(activeDenomination);
   }
 });
+
