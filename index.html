@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CreedCompare</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <h1>creedcompare</h1>
+    </header>
+
+    <main class="page-content">
+      <section id="home-view" class="view active" aria-label="Top-level denominations"></section>
+
+      <section id="detail-view" class="view" aria-live="polite">
+        <button id="back-button" class="back-button" type="button">← Back to main boxes</button>
+        <h2 id="detail-title"></h2>
+        <div id="child-grid" class="grid"></div>
+      </section>
+
+      <section id="child-info-view" class="view" aria-live="polite">
+        <button id="back-to-detail-button" class="back-button" type="button">← Back to denomination details</button>
+        <h2 id="child-info-title"></h2>
+        <article id="child-info-box" class="summary-box"></article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
